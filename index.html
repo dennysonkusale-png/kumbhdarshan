@@ -18,9 +18,7 @@
   }catch(e){}
 })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="assets/fonts.css" rel="stylesheet">
 <style>
 /* ============ THEME ============ */
 :root{
@@ -1221,7 +1219,7 @@ function buildDetailHtml(ev){
   return '<!DOCTYPE html><html lang="'+LANG+'" data-lang="'+LANG+'"><head><meta charset="UTF-8">'
     +'<meta name="viewport" content="width=device-width, initial-scale=1.0">'
     +'<title>'+esc(title)+' \u2014 Kumbh Darshan</title>'+FAVICON_LINK
-    +'<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">'
+    +'<link href="'+new URL('assets/fonts.css',location.href).href+'" rel="stylesheet">'
     +'<scr'+'ipt>'+DETAIL_HEAD_SCRIPT+'</scr'+'ipt>'
     +'<style>'+DETAIL_CSS+'</style></head><body>'
     +'<header class="dhead"><div class="dwrap"><span class="dbrand"><span class="om">\u0950</span> Kumbh Darshan</span><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">\u25d0</button></div></header>'
